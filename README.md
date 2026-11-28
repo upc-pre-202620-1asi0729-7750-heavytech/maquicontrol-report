@@ -182,7 +182,7 @@ La [sección 5.2.4](#524-sprint-4) relaciona las tareas con los commits, las com
 
 ### Gráficos de GitHub Insights
 
-Los siguientes gráficos se obtuvieron de la pestaña **Insights** de cada repositorio de la organización. La vista **Contributors** muestra los commits por integrante en la rama `main` durante los últimos tres meses, sin contar los merge commits. La vista **Commits** muestra la cantidad de commits por semana durante el último año.
+Los siguientes gráficos se obtuvieron de la pestaña **Insights** de cada repositorio de la organización. La vista **Contributors** muestra los commits por integrante en la rama `main` durante el último mes (y en el trimestre de octubre en el caso de la Fake API), sin contar los merge commits. La vista **Commits** muestra la cantidad de commits por semana durante el último año.
 
 #### Informe (`maquicontrol-report`)
 
