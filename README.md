@@ -85,6 +85,8 @@
 | 0.23 | 27/11/2026 | Mathias Alejandro Castillo Guevara | Ampliación y precisión del incremento de historial mecánico (US-033) en el Reporte de colaboración - Sprint 4 y la sección 5.2.4 Sprint 4: detalle técnico de los 9 commits individuales (`d84f109`–`e6d58fe`) y el merge `2578ddd` en `develop` de `maquicontrol-webapp`, actualización del cronograma y la tabla del Sprint Backlog 4, recuento exacto de pruebas unitarias (23 pruebas en 4 archivos), consumo de `GET /api/v1/maintenances/history` y trazabilidad de integración. |
 | 0.24 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Actualización de la sección Video About-the-Team con la versión final del video: resumen, cuadro representativo, duración, pauta de secuencias y enlaces de Microsoft Stream y YouTube; actualización del anexo de videos. |
 | 0.25 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Incorporación de la captura del diálogo de historial mecánico (US-033) en el punto 5.2.4.5 Execution Evidence for Sprint Review. |
+| 0.26 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Registro en el punto 5.2.4.4 del enlace a los Términos del servicio, con protección de datos personales y compromiso ético, agregado al footer del Landing Page. |
+| 0.27 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Actualización de los gráficos de GitHub Insights (Contributors y Commits) de los repositorios del informe, la aplicación web, la Landing Page y la RESTful API después de la integración en `main` de la entrega TB2, con la descripción del aporte del Sprint 4 en cada repositorio. |
 
 ## Project Report Collaboration Insights
 
@@ -183,7 +185,7 @@ Los siguientes gráficos se obtuvieron de la pestaña **Insights** de cada repos
 
 #### Informe (`maquicontrol-report`)
 
-El informe concentra la mayor participación del equipo. Los aportes se registran desde septiembre, durante AV1, y continúan en octubre con las correcciones y el desarrollo de TB1, y en noviembre con la corrección del Capítulo IV y el Sprint 3 del avance AV2.
+El informe concentra la mayor participación del equipo. Los aportes se registran desde septiembre, durante AV1, y continúan en octubre con las correcciones y el desarrollo de TB1, en noviembre con la corrección del Capítulo IV y el Sprint 3 del avance AV2 y, en la última semana, con el Sprint 4, las correcciones del AV2 y el cierre de la entrega TB2, que es el periodo con más commits después de AV1. En el Sprint 4 aparecen los aportes de Mathias Castillo (historial mecánico) y de Kevin Salazar (AresSalamar), que se incorporó al equipo en este Sprint.
 
 ![Contributors del repositorio del informe](assets/insights-report-contributors.png)
 
@@ -191,7 +193,7 @@ El informe concentra la mayor participación del equipo. Los aportes se registra
 
 #### Aplicación web (`maquicontrol-webapp`)
 
-La aplicación web se desarrolló en el Sprint 2, entre fines de septiembre y la primera semana de octubre, hasta la publicación de la versión `v1.0.1`. En noviembre, durante el Sprint 3, se conectó con la RESTful API.
+La aplicación web se desarrolló en el Sprint 2, entre fines de septiembre y la primera semana de octubre, hasta la publicación de la versión `v1.0.1`. En noviembre, durante el Sprint 3, se conectó con la RESTful API, y en la última semana del ciclo se integraron los incrementos del Sprint 4: los filtros por categoría y ubicación de Kevin Salazar (AresSalamar) y el historial mecánico de Mathias Castillo, publicados en la versión `v3.0.0`.
 
 ![Contributors del repositorio de la aplicación web](assets/insights-webapp-contributors.png)
 
@@ -199,7 +201,7 @@ La aplicación web se desarrolló en el Sprint 2, entre fines de septiembre y la
 
 #### Landing Page (`maquicontrol-website`)
 
-La Landing Page se construyó en el Sprint 1 y se actualizó en el Sprint 2 con los enlaces hacia la aplicación web, en la versión `v2.0.0`.
+La Landing Page se construyó en el Sprint 1 y se actualizó en el Sprint 2 con los enlaces hacia la aplicación web, en la versión `v2.0.0`. En el cierre del ciclo se incorporaron los videos About-the-Product y About-the-Team y el enlace a los Términos del servicio en el footer, publicados en las versiones `v4.0.0` y `v4.0.1`.
 
 ![Contributors del repositorio de la Landing Page](assets/insights-website-contributors.png)
 
@@ -215,11 +217,11 @@ El repositorio de la Fake API se creó en octubre para publicar en Azure App Ser
 
 #### RESTful API (`maquicontrol-platform`)
 
-El repositorio de la RESTful API se creó en noviembre, durante el Sprint 3. Es el repositorio con más integrantes participando en el código, porque cada uno desarrolló uno o más Bounded Contexts.
+El repositorio de la RESTful API se creó en noviembre, durante el Sprint 3. Es el repositorio con más integrantes participando en el código, porque cada uno desarrolló uno o más Bounded Contexts. Después del Sprint 3 el repositorio solo recibió la migración del despliegue a contenedor y el cambio de nombre a `maquicontrol-platform`, ya que el Sprint 4 se resolvió en la aplicación web sin modificar la API.
 
 ![Contributors del repositorio de la RESTful API](assets/insights-backend-contributors.png)
 
-![Commits por semana del repositorio de la RESTful API](assets/sprint-3-backend-commits.png)
+![Commits por semana del repositorio de la RESTful API](assets/insights-backend-commits.png)
 
 ## Contenido
 
@@ -3093,6 +3095,8 @@ La verificación se ejecutó localmente sobre las ramas de funcionalidad y tras 
 | Diferencia entre los incrementos verificados y `develop` después del merge | Sin diferencias en el contenido de los archivos de ambos incrementos (`bed98fa` y `2578ddd`). |
 
 Las pruebas de `machinery-list.spec.ts` cubren categoría, coincidencias parciales de distrito, normalización del departamento, combinación de criterios, limpieza, ausencia de coincidencias, actualización del catálogo, conservación de los estados de carga, error y catálogo vacío y restricción de alquiler para equipos reservados. Adicionalmente, la prueba del historial mecánico verifica la presencia del botón `.history-action` en las cuatro tarjetas, la invocación a `loadMaintenanceHistory(101)` al abrirlo, el renderizado del diálogo modal `.history-dialog` con el nombre de la maquinaria, el tipo, el estado, la fecha formateada (`dd/MM/yyyy`) y la descripción del mantenimiento, y el llamado a `clearMaintenanceHistory()` al cerrar el diálogo.
+
+**Términos del servicio y protección de datos:** en el cierre del Sprint 4 se agregó al footer del Landing Page el enlace **Terms of service / Términos del servicio** (claves i18n `footerTerms` en `en.json` y `es.json`), que abre la página pública `/terms` de la aplicación web. Así ambos productos exponen desde su footer los mismos términos, que incluyen las responsabilidades de dueños de flota y contratistas, las tarifas y pagos, el tratamiento de datos personales según la Ley N.° 29733, Ley de Protección de Datos Personales, y el compromiso con el Código de Ética de Ingeniería de Software de ACM/IEEE y el Código de Ética del CIP.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
