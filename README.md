@@ -36,12 +36,11 @@
 
 <p><strong>Integrantes</strong></p>
 
-<table>
-  <tr><th align="left">Código</th><th align="left">Apellidos y nombres</th></tr>
-  <tr><td align="left">u202410783</td><td align="left">Castillo Guevara, Mathias Alejandro</td></tr>
-  <tr><td align="left">u202416147</td><td align="left">Cespedes Lezcano, Carlos Gabriel</td></tr>
-  <tr><td align="left">u202417747</td><td align="left">Salazar Marquina, Kevin Junior</td></tr>
-</table>
+<p>u202410783 &nbsp;&nbsp; Castillo Guevara, Mathias Alejandro</p>
+
+<p>u202416147 &nbsp;&nbsp; Cespedes Lezcano, Carlos Gabriel&nbsp;&nbsp;&nbsp;</p>
+
+<p>u202417747 &nbsp;&nbsp; Salazar Marquina, Kevin Junior&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
 
 <br>
 
@@ -89,7 +88,7 @@
 | 0.26 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Registro en el punto 5.2.4.4 del enlace a los Términos del servicio, con protección de datos personales y compromiso ético, agregado al footer del Landing Page. |
 | 0.27 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Actualización de los gráficos de GitHub Insights (Contributors y Commits) de los repositorios del informe, la aplicación web, la Landing Page y la RESTful API después de la integración en `main` de la entrega TB2, con la descripción del aporte del Sprint 4 en cada repositorio. |
 | 0.28 | 28/11/2026 | Carlos Gabriel Cespedes Lezcano | Revisión final para la versión v4.0.2: descripción de la startup alineada con los segmentos de Lima, perfiles de integrantes con el equipo actual, Student Outcome en tiempo pasado para las entregas ya expuestas, Lean UX Canvas actualizado, flujo de integración real en GitFlow, asistentes y cronograma del Sprint Planning 4 corregidos, versiones vigentes de los productos en los anexos y bibliografía ordenada y ampliada. |
-| 0.29 | 01/12/2026 | Carlos Gabriel Cespedes Lezcano | Ajustes posteriores a la exposición: integrantes de la carátula alineados en una tabla de código y nombres, enlace al tablero de Trello en el punto 5.2.3.3 Sprint Backlog 3, Student Outcome de TB2 en tiempo pasado y redacción del Reporte de colaboración de AV1 en tiempo pasado. |
+| 0.29 | 01/12/2026 | Carlos Gabriel Cespedes Lezcano | Ajustes posteriores a la exposición: códigos y nombres de los integrantes de la carátula alineados, sin tabla ni bordes, enlace al tablero de Trello en el punto 5.2.3.3 Sprint Backlog 3, Student Outcome de TB2 en tiempo pasado y redacción del Reporte de colaboración de AV1 en tiempo pasado. |
 
 ## Project Report Collaboration Insights
 
